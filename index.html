@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Georgina Anane Assumang, an aspiring software developer.">
+<title>Georgina Anane Assumang | Aspiring Software Developer</title>
+<style>
+:root{--navy:#101b35;--blue:#2457d6;--gold:#d6a84f;--ink:#202a3b;--muted:#667085;--paper:#f5f7fb}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:white;padding:22px max(6%,calc((100% - 1100px)/2));display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--gold)}nav{display:flex;gap:20px;flex-wrap:wrap}nav a{color:#e7ecf8;text-decoration:none;font-size:14px}nav a:hover{color:var(--gold)}
+main{max-width:1100px;margin:auto;padding:0 22px}.hero{padding:86px 0 76px;display:grid;grid-template-columns:1.4fr .8fr;gap:38px;align-items:center}
+.eyebrow{color:var(--blue);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.08;margin:12px 0 18px;color:var(--navy)}
+.hero p{font-size:18px;color:var(--muted);max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:12px 19px;border-radius:9px;text-decoration:none;font-weight:700;background:var(--blue);color:white}.btn.secondary{background:white;color:var(--navy);border:1px solid #d9dfeb}
+.profile-card{background:white;border:1px solid #e5e9f2;border-radius:22px;padding:30px;box-shadow:0 18px 45px #18284a12;text-align:center}
+.avatar{width:118px;height:118px;border-radius:50%;margin:0 auto 18px;background:linear-gradient(135deg,var(--navy),var(--blue));display:grid;place-items:center;color:white;font-size:34px;font-weight:800;border:5px solid #f0e4c9}
+.profile-card h2{margin:0;color:var(--navy);font-size:21px}.profile-card p{font-size:14px;margin:6px 0;color:var(--muted)}
+section{padding:55px 0}.section-title{font-size:30px;color:var(--navy);margin:0 0 8px}.section-intro{color:var(--muted);margin:0 0 25px}
+.panel{background:white;border:1px solid #e5e9f2;border-radius:16px;padding:25px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{padding:18px;border-radius:12px;background:#f6f8fc;border:1px solid #e9edf5;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{background:white;border:1px solid #e5e9f2;border-radius:16px;padding:24px}.project h3{margin:0 0 8px;color:var(--navy)}.tag{display:inline-block;background:#edf2ff;color:#244db5;border-radius:30px;padding:4px 10px;font-size:12px;font-weight:700;margin:5px 5px 0 0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.contact-item{background:#fff;border:1px solid #e5e9f2;border-radius:12px;padding:18px}.contact-item strong{display:block;color:var(--navy);font-size:13px;text-transform:uppercase;letter-spacing:.7px}.contact-item a{color:var(--blue);text-decoration:none;overflow-wrap:anywhere}.message-form{margin-top:22px;background:#fff;border:1px solid #e5e9f2;border-radius:16px;padding:24px}.message-form label{display:block;font-weight:700;color:var(--navy);margin:13px 0 6px}.message-form input,.message-form textarea{width:100%;padding:12px;border:1px solid #d7deea;border-radius:8px;font:inherit}.message-form textarea{min-height:130px;resize:vertical}.message-form button{margin-top:16px;border:0;cursor:pointer;font:inherit}.form-note{font-size:13px;color:var(--muted);margin-bottom:0}
+footer{text-align:center;background:var(--navy);color:#dce4f4;padding:25px;font-size:13px}
+@media(max-width:720px){.hero{grid-template-columns:1fr;padding:55px 0}.profile-card{max-width:420px}.skills{grid-template-columns:repeat(2,1fr)}.cards,.contact-grid{grid-template-columns:1fr}header{padding:18px 22px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">GEORGINA <span>ASSUMANG</span></div>
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <div class="eyebrow">Aspiring Software Developer</div>
+      <h1>Georgina Anane Assumang</h1>
+      <p>I am an aspiring software developer building my knowledge in technology and software development. I enjoy learning, solving problems, and creating useful digital experiences. I am growing my skills through practice and hands-on projects.</p>
+      <div class="actions">
+        <a class="btn" href="#projects">Explore my work</a>
+        <a class="btn secondary" href="mailto:georginaananeassumang@gmail.com">Contact me</a>
+      </div>
+    </div>
+    <aside class="profile-card">
+      <div class="avatar">GA</div>
+      <h2>Georgina Anane Assumang</h2>
+      <p>Aspiring Software Developer</p>
+      <p>Curious mind · Continuous learner · Problem solver</p>
+    </aside>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-intro">A short introduction</p>
+    <div class="panel">
+      I am at the beginning of my software development journey, with an interest in using technology to solve everyday problems. I am committed to learning programming concepts, improving my technical abilities, and building projects that demonstrate my progress. I value creativity, patience, teamwork, and continuous improvement.
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Skills & Learning</h2>
+    <p class="section-intro">Add or update these as you gain experience.</p>
+    <div class="skills">
+      <div class="skill">Computer Literacy</div>
+      <div class="skill">Problem Solving</div>
+      <div class="skill">Creative Thinking</div>
+      <div class="skill">Learning Programming</div>
+      <div class="skill">Communication</div>
+      <div class="skill">Teamwork</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Projects & Practice</h2>
+    <p class="section-intro">A space to showcase work as you build it.</p>
+    <div class="cards">
+      <article class="project">
+        <h3>Gina's Tech Business Website</h3>
+        <p>A developing business website concept to introduce IT services, provide contact details, and let visitors make service enquiries.</p>
+        <span class="tag">Web design</span><span class="tag">In progress</span>
+      </article>
+      <article class="project">
+        <h3>Personal Portfolio</h3>
+        <p>This portfolio is an introductory project that presents my background, learning interests, and contact information in one place.</p>
+        <span class="tag">HTML</span><span class="tag">CSS</span>
+      </article>
+    </div>
+  </section>
+
+  <section id="goals">
+    <h2 class="section-title">My Career Goal</h2>
+    <div class="panel">My goal is to become a skilled software developer who creates reliable, accessible, and helpful technology solutions. I plan to keep learning, practise consistently, and build a strong portfolio of real projects.</div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Get in Touch</h2>
+    <p class="section-intro">I welcome learning opportunities, collaboration, and professional enquiries.</p>
+    <div class="contact-grid">
+      <div class="contact-item"><strong>Email</strong><a href="mailto:georginaananeassumang@gmail.com">georginaananeassumang@gmail.com</a></div>
+      
+    </div>
+    <form class="message-form" id="messageForm">
+      <h3 style="margin:0;color:var(--navy)">Send me a message</h3>
+      <p class="form-note">Fill in the details below. Your email app will open with the message addressed to Georgina.</p>
+      <label for="senderName">Your name</label>
+      <input id="senderName" name="senderName" type="text" autocomplete="name" placeholder="Enter your name" required>
+      <label for="senderEmail">Your email</label>
+      <input id="senderEmail" name="senderEmail" type="email" autocomplete="email" placeholder="Enter your email address" required>
+      <label for="senderMessage">Your message</label>
+      <textarea id="senderMessage" name="senderMessage" placeholder="Write your message here..." required></textarea>
+      <button class="btn" type="submit">Send message by email</button>
+    </form>
+    <script>
+      document.getElementById('messageForm').addEventListener('submit', function(event) {
+        event.preventDefault();
+        const name = document.getElementById('senderName').value.trim();
+        const email = document.getElementById('senderEmail').value.trim();
+        const message = document.getElementById('senderMessage').value.trim();
+        const subject = `Portfolio enquiry from ${name}`;
+        const body = `Hello Georgina,\n\nMy name is ${name}.\nMy email is ${email}.\n\n${message}`;
+        window.location.href = 'mailto:georginaananeassumang@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      });
+    </script>
+  </section>
+</main>
+<footer>© <span id="year">2026</span> Georgina Anane Assumang · Aspiring Software Developer</footer>
+</body>
+</html>
